@@ -24,6 +24,12 @@ https://stream.syritv.al/live/syritv/playlist.m3u8
 https://zjarr.future.al/hls/playlist.m3u8
 #EXTINF:-1,TVA News
 https://live.tvanews.com/live/tvanews/chunklist_w270749722.m3u8
+#EXTINF:0,Scan TV
+https://scantvstream.pdf-to-img.com/Digitalb/Admin01/Admin01/chunklist_w1672637178.m3u8
+#EXTINF:-1,Telegraf News TV
+https://customer-x5xq63c2m2xwewn6.cloudflarestream.com/abcfde8c18946def1883e3dba6fb4892/manifest/stream_t3b040d2cf221e0b509376b503dd4e262_r2105150710.m3u8?llhlsHBs=0.9&lps=a8f80343c03caa38&rcu=1798360038885&CMCD=cid%3D%22Cloudflare%20Stream%20Player%20e0ab8be%22%2Cmtp%3D64600%2Cot%3Dm%2Csf%3Dh%2Csid%3D%2246780fc2-7715-441a-b6ca-32609e7c39a3%22
+#EXTINF:-1,Pamfleti TV
+https://vs.sednastream.com:1936/pamfletitv/pamfletitv/playlist.m3u8
 #EXTINF:0,Plus FM
 http://radio5.pro-fhi.net:9041/1
 #EXTINF:0,Plus FM Chill
