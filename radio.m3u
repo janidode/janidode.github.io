@@ -54,6 +54,10 @@ https://orf-live.ors-shoutcast.at/wie-q1a
 https://buf-streamb1-ais-relay1.streamb.live/SB00222/playlist.m3u8
 #EXTINF:0,Arabella Munich
 https://edge07.stream.radioarabella.de/radioarabella-muenchen?aggregator=aramuc
+#EXTINF:0,NRJ Munich
+https://frontend.streamonkey.net/energy-muenchen?aggregator=radiode
+#EXTINF:0,NRJ Wien
+https://streaming.nrjaudio.fm/oujyhcnxeb5p?origine=radioplayer&rp_source=1&aw_0_req.userConsentV2=%5Bobject+Object%5D&=&&___cb=857776322668031
 #EXTINF:0,Top Albania Radio
 https://live.top-media.al/tar
 #EXTINF:0,ENERGY Radio Albania
