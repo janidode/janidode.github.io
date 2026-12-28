@@ -58,6 +58,8 @@ https://edge07.stream.radioarabella.de/radioarabella-muenchen?aggregator=aramuc
 https://frontend.streamonkey.net/energy-muenchen?aggregator=radiode
 #EXTINF:0,NRJ Wien
 https://streaming.nrjaudio.fm/oujyhcnxeb5p?origine=radioplayer&rp_source=1&aw_0_req.userConsentV2=%5Bobject+Object%5D&=&&___cb=857776322668031
+#EXTINF:0,Radio 2Day
+https://radio2day.ip-streaming.net/radio2dayaacp
 #EXTINF:0,Top Albania Radio
 https://live.top-media.al/tar
 #EXTINF:0,ENERGY Radio Albania
