@@ -52,6 +52,8 @@ https://audiostreams.deluxemusic.tv/lounge/aac-64
 https://orf-live.ors-shoutcast.at/wie-q1a
 #EXTINF:0,Z103.5
 https://buf-streamb1-ais-relay1.streamb.live/SB00222/playlist.m3u8
+#EXTINF:0,Arabella Munich
+https://edge07.stream.radioarabella.de/radioarabella-muenchen?aggregator=aramuc
 #EXTINF:0,Top Albania Radio
 https://live.top-media.al/tar
 #EXTINF:0,ENERGY Radio Albania
