@@ -48,6 +48,8 @@ https://stream.klassikradio.de/beats-national/aac-128/radiode
 https://audiostreams.deluxemusic.tv/easy/mp3-192/
 #EXTINF:0,Deluxe Music Lounge
 https://audiostreams.deluxemusic.tv/lounge/aac-64
+#EXTINF:0,ORF Wien
+https://orf-live.ors-shoutcast.at/wie-q1a
 #EXTINF:0,Top Albania Radio
 https://live.top-media.al/tar
 #EXTINF:0,ENERGY Radio Albania
